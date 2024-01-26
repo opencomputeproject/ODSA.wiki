@@ -587,6 +587,7 @@ Click [https://www.opencompute.org/wiki/Server/ODSA/Recordings_from_Past_Workstr
 | IEEE/IBM/Tesla/Avera/ASE	
 | [https://www.youtube.com/watch?v=FgdKR_YAKJo&feature=youtu.be Video]
 |-
+|}
 
 {| class="wikitable"
 |+ style="text-align: left;" | ODSA Workshop @ Intel: June 10th, 2019: [https://www.dropbox.com/sh/bgao1g262aklbz5/AACFfyIwtW1aMZWkQ7rpY5Jpa?dl=0 Pictures] [https://www.youtube.com/watch?v=-LA4fj0KTYg&feature=youtu.be Video]
@@ -661,6 +662,7 @@ Click [https://www.opencompute.org/wiki/Server/ODSA/Recordings_from_Past_Workstr
 | NXP/Avera Semi/Ayar Labs/Facebook/ Granite RIver Labs/Kandou
 | [https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/2abe17fde6e924757c78c6dd61dac2444eef1c1c.pdf Slides]
 |-
+|}
 
 {| class="wikitable"
 |+ style="text-align: left;" | ODSA Workshop @ Samsung: March 28th, 2019: [https://www.dropbox.com/sh/q3sivgm82p50t3c/AAB5Fe3JqNJ1_pR7q_vyIKbva?dl=0 Pictures]
