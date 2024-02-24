@@ -4,7 +4,7 @@ Welcome to the OCP Open Domain-Specific Architecture Sub-Project under the OCP S
 
 ==Project Leadership==
 Sub Project Lead
-*[mailto:jawad.nasrullah@ocproject.net Jawad Nasrullah]
+*[Jawad Nasrullah](mailto:jawad@ocproject.net)
 
 Sub Project Lead Emeritus (2018-2023)
 *[mailto:bapi.vinnakota@ocproject.net Bapi Vinnakota]
